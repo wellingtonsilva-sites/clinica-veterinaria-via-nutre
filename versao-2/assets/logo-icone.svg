@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78 68" role="img" aria-label="Via Nutre">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2.6" y="1.9" width="73.3" height="64" rx="11" fill="#fff" stroke="#2b2f80" stroke-width="3.5"/>
+    <path d="M14.6 13.2 L45.3 54.5" stroke="#0ea25e" stroke-width="8.75"/>
+    <path d="M27.8 54.5 V12.6 L63.4 54.5 V12.6" stroke="#2b2f80" stroke-width="8.75"/>
+    <path d="M45.3 54.5 V12.6" stroke="#0ea25e" stroke-width="8.75"/>
+  </g>
+</svg>

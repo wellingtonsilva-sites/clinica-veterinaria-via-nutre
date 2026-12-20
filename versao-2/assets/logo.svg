@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 68" role="img" aria-label="Via Nutre">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2.6" y="1.9" width="73.3" height="64" rx="11" stroke="#2b2f80" stroke-width="3.5"/>
+    <path d="M14.6 13.2 L45.3 54.5" stroke="#0ea25e" stroke-width="8.75"/>
+    <path d="M27.8 54.5 V12.6 L63.4 54.5 V12.6" stroke="#2b2f80" stroke-width="8.75"/>
+    <path d="M45.3 54.5 V12.6" stroke="#0ea25e" stroke-width="8.75"/>
+    <path d="M89 9 L133 61 V9 M152 9 V61 M170 61 V9 L214 61" stroke="#0ea25e" stroke-width="11"/>
+    <path d="M232 61 V9 L275 61 V9 M296.5 9 V42 A19 19 0 0 0 334.5 42 V9 M354 9 H392 M373 9 V61 M413 61 V9 H430 A12.5 12.5 0 0 1 430 34 L445 61 M463 9 H494 M463 35 H494 M463 61 H494" stroke="#2b2f80" stroke-width="11"/>
+  </g>
+</svg>
